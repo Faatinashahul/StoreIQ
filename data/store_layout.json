@@ -1,0 +1,149 @@
+{
+  "stores": [
+    {
+      "store_id": "ST1008",
+      "store_name": "Purplle Store 1 - Mall",
+      "city": "Mumbai",
+      "open_hours": { "open": "10:00", "close": "22:00" },
+      "cameras": [
+        { "camera_id": "CAM1", "type": "zone",    "file": "CAM 1 - zone.mp4",    "description": "Main floor - K-Beauty/Skincare wall" },
+        { "camera_id": "CAM2", "type": "zone",    "file": "CAM 2 - zone.mp4",    "description": "Main floor - Makeup / colour wall" },
+        { "camera_id": "CAM3", "type": "entry",   "file": "CAM 3 - entry.mp4",   "description": "Entry/Exit glass threshold" },
+        { "camera_id": "CAM5", "type": "billing", "file": "CAM 5 - billing.mp4", "description": "Billing counter area" }
+      ],
+      "zones": [
+        {
+          "zone_id": "ZONE_ENTRY",
+          "zone_name": "Entry / Exit",
+          "zone_type": "ENTRY",
+          "sku_zone": null,
+          "is_revenue_zone": false,
+          "camera_ids": ["CAM3"],
+          "polygon": [[0,0],[1920,0],[1920,400],[0,400]]
+        },
+        {
+          "zone_id": "ZONE_KBEAUTY",
+          "zone_name": "K-Beauty / Skincare",
+          "zone_type": "SHELF",
+          "sku_zone": "SKINCARE",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM1"],
+          "polygon": [[0,0],[960,0],[960,1080],[0,1080]]
+        },
+        {
+          "zone_id": "ZONE_KBEAUTY_RIGHT",
+          "zone_name": "Skincare Right",
+          "zone_type": "SHELF",
+          "sku_zone": "SKINCARE",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM1"],
+          "polygon": [[960,0],[1920,0],[1920,1080],[960,1080]]
+        },
+        {
+          "zone_id": "ZONE_MAKEUP_COLOUR",
+          "zone_name": "Makeup / Colour",
+          "zone_type": "SHELF",
+          "sku_zone": "MAKEUP",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM2"],
+          "polygon": [[400,0],[1920,0],[1920,800],[400,800]]
+        },
+        {
+          "zone_id": "ZONE_FRAGRANCE_NAIL",
+          "zone_name": "Fragrance & Nail",
+          "zone_type": "DISPLAY",
+          "sku_zone": "FRAGRANCE",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM2"],
+          "polygon": [[0,0],[400,0],[400,1080],[0,1080]]
+        },
+        {
+          "zone_id": "ZONE_MAKEUP_UNIT",
+          "zone_name": "Makeup Unit / Demo",
+          "zone_type": "DISPLAY",
+          "sku_zone": "MAKEUP",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM2"],
+          "polygon": [[400,800],[1200,800],[1200,1080],[400,1080]]
+        },
+        {
+          "zone_id": "ZONE_BILLING",
+          "zone_name": "Billing Counter",
+          "zone_type": "BILLING",
+          "sku_zone": null,
+          "is_revenue_zone": false,
+          "camera_ids": ["CAM5"],
+          "polygon": [[0,0],[1920,0],[1920,1080],[0,1080]]
+        }
+      ]
+    },
+    {
+      "store_id": "ST1076",
+      "store_name": "Purplle Store 2 - Mall",
+      "city": "Mumbai",
+      "open_hours": { "open": "10:00", "close": "22:00" },
+      "cameras": [
+        { "camera_id": "CAM1", "type": "entry",   "file": "entry 1.mp4",       "description": "Entry/Exit glass threshold cam 1" },
+        { "camera_id": "CAM1B","type": "entry",   "file": "entry 2.mp4",       "description": "Entry/Exit glass threshold cam 2" },
+        { "camera_id": "CAM2", "type": "zone",    "file": "zone.mp4",          "description": "Main floor zone coverage" },
+        { "camera_id": "CAM6", "type": "billing", "file": "billing_area.mp4",  "description": "Billing counter area" }
+      ],
+      "zones": [
+        {
+          "zone_id": "ZONE_ENTRY",
+          "zone_name": "Entry / Exit",
+          "zone_type": "ENTRY",
+          "sku_zone": null,
+          "is_revenue_zone": false,
+          "camera_ids": ["CAM1","CAM1B"],
+          "polygon": [[0,0],[1920,0],[1920,600],[0,600]]
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z01",
+          "zone_name": "Left Shelf - Skincare",
+          "zone_type": "SHELF",
+          "sku_zone": "SKINCARE",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM2"],
+          "polygon": [[0,0],[480,0],[480,1080],[0,1080]]
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z02",
+          "zone_name": "Center Display",
+          "zone_type": "DISPLAY",
+          "sku_zone": "MAKEUP",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM2"],
+          "polygon": [[480,300],[1440,300],[1440,1080],[480,1080]]
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z03",
+          "zone_name": "Right Shelf - Makeup",
+          "zone_type": "SHELF",
+          "sku_zone": "MAKEUP",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM2"],
+          "polygon": [[1440,0],[1920,0],[1920,1080],[1440,1080]]
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z04",
+          "zone_name": "Gondola 1 - Fragrance",
+          "zone_type": "DISPLAY",
+          "sku_zone": "FRAGRANCE",
+          "is_revenue_zone": true,
+          "camera_ids": ["CAM2"],
+          "polygon": [[480,0],[1440,0],[1440,300],[480,300]]
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z_BILLING_01",
+          "zone_name": "Billing Counter Queue",
+          "zone_type": "BILLING",
+          "sku_zone": null,
+          "is_revenue_zone": false,
+          "camera_ids": ["CAM6"],
+          "polygon": [[0,0],[1920,0],[1920,1080],[0,1080]]
+        }
+      ]
+    }
+  ]
+}

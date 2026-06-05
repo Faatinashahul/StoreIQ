@@ -1,0 +1,13 @@
+# Detection pipeline dependencies (run on the machine WITH the videos, not in Docker)
+# Install with: pip install -r requirements-pipeline.txt
+
+ultralytics>=8.2.0          # YOLOv8 — downloads yolov8n.pt on first run
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+torch>=2.2.0                # CPU-only fine for inference
+requests>=2.32.0
+rich>=13.7.0
+
+# Optional: OCR for CCTV timestamp extraction
+# pytesseract>=0.3.10
+# Pillow>=10.0.0

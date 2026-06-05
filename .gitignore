@@ -1,0 +1,50 @@
+# Database
+data/store_intelligence.db
+data/store_intelligence.db-shm
+data/store_intelligence.db-wal
+
+# Generated events
+data/events/
+
+# Videos (too large + licence)
+videos/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ML model weights
+*.pt
+*.pth
+*.onnx
+
+# Environment
+.env
+.venv
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Coverage
+.coverage
+htmlcov/
