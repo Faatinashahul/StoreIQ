@@ -2,7 +2,6 @@
 
 **End-to-end retail analytics pipeline**: Raw CCTV footage → Person detection → Structured events → REST API → Live web dashboard.
 
-Built for the Purplle Engineering Hiring Challenge. Converts physical store camera footage into the same quality of analytics that online channels take for granted.
 
 **North Star Metric: Offline Store Conversion Rate**
 > Conversion Rate = Visitors who completed a purchase ÷ Total unique visitors
